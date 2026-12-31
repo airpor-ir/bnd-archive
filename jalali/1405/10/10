@@ -167,7 +167,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T10:45:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -184,7 +184,17 @@
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:32:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T10:45:00"
+            ]
+          }
+        }
+      ]
     },
     "TBZ5681": {
       "flight_number": "TBZ5681",
