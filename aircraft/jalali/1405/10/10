@@ -1,0 +1,72 @@
+{
+  "arrivals": {
+    "QSM1220": {
+      "flight_number": "QSM1220",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1095": {
+      "flight_number": "IRM1095",
+      "registration": "EP-MJD",
+      "type": null,
+      "icao24": "733544",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5681": {
+      "flight_number": "TBZ5681",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "QSM1221": {
+      "flight_number": "QSM1221",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1094": {
+      "flight_number": "IRM1094",
+      "registration": "EP-MJD",
+      "type": null,
+      "icao24": "733544",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5682": {
+      "flight_number": "TBZ5682",
+      "registration": "EP-TAF",
+      "type": null,
+      "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "arrivals": {
+    "SHI4323": {
+      "flight_number": "SHI4323",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-30T09:53:12+03:30",
+      "tracked_to": "2026-12-30T09:53:12+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRB912": {
+      "flight_number": "IRB912",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "VRH5814": {
+      "flight_number": "VRH5814",
+      "registration": "EP-VBM",
+      "type": null,
+      "icao24": "73584d",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM1094": {
+      "flight_number": "IRM1094",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4322": {
+      "flight_number": "SHI4322",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-30T11:50:56+03:30",
+      "tracked_to": "2026-12-30T11:50:56+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRB913": {
+      "flight_number": "IRB913",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "VRH5815": {
+      "flight_number": "VRH5815",
+      "registration": "EP-VBM",
+      "type": null,
+      "icao24": "73584d",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
