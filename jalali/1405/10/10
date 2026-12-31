@@ -442,16 +442,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:40:00",
-      "estimated": "2026-12-31T14:25:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T14:40:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست14:40 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -466,6 +469,46 @@
             "estimated": [
               null,
               "2026-12-31T14:25:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:42:10+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T14:25:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T14:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست14:40 | دریافت بار"
+              }
             ]
           }
         }
@@ -1185,7 +1228,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "4-6",
@@ -1235,6 +1278,21 @@
             "check_in_text": [
               "4-5",
               "4-6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T14:42:10+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
             ]
           }
         }
