@@ -32,6 +32,17 @@
       "sources": [
         "board THR"
       ]
+    },
+    "AXV7714": {
+      "flight_number": "AXV7714",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
     }
   },
   "departures": {
@@ -62,6 +73,17 @@
       "registration": "EP-TAF",
       "type": null,
       "icao24": "735026",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7715": {
+      "flight_number": "AXV7715",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
