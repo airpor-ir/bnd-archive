@@ -167,16 +167,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:00:00",
-      "estimated": "2026-12-31T10:45:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T10:47:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست10:47 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -191,6 +194,46 @@
             "estimated": [
               null,
               "2026-12-31T10:45:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T10:52:15+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T10:45:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T10:47:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست10:47 | دریافت بار"
+              }
             ]
           }
         }
@@ -208,7 +251,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:50:00",
-      "estimated": null,
+      "estimated": "2026-12-31T12:05:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -225,7 +268,17 @@
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T10:52:15+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T12:05:00"
+            ]
+          }
+        }
+      ]
     },
     "TBN6225": {
       "flight_number": "TBN6225",
