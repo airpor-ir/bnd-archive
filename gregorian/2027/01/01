@@ -27,9 +27,23 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T13:32:13+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "IRC644": {
       "flight_number": "IRC644",
@@ -58,9 +72,23 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T15:22:13+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "SHI5560": {
       "flight_number": "SHI5560",
@@ -89,9 +117,23 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T16:11:33+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "IRM1095": {
       "flight_number": "IRM1095",
@@ -120,9 +162,23 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T17:01:34+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "PRS4486": {
       "flight_number": "PRS4486",
@@ -151,9 +207,23 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T17:51:34+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "KRU2672": {
       "flight_number": "KRU2672",
@@ -182,9 +252,23 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T17:51:34+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "IRB912": {
       "flight_number": "IRB912",
@@ -213,9 +297,23 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-31T20:31:31+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "IRC647": {
       "flight_number": "IRC647",
@@ -244,9 +342,23 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-31T21:21:34+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     },
     "SHI4323": {
       "flight_number": "SHI4323",
@@ -275,9 +387,23 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T21:51:38+03:30",
-      "last_seen": "2026-12-31T23:21:30+03:30",
-      "gone_at": "2026-12-31T23:31:30+03:30",
-      "history": []
+      "last_seen": null,
+      "gone_at": null,
+      "history": [
+        {
+          "at": "2027-01-01T02:02:03+03:30",
+          "changes": {
+            "last_seen": [
+              "2026-12-31T23:21:30+03:30",
+              null
+            ],
+            "gone_at": [
+              "2026-12-31T23:31:30+03:30",
+              null
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
