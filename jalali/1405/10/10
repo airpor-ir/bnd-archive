@@ -442,7 +442,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T14:40:00",
-      "estimated": null,
+      "estimated": "2026-12-31T14:25:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -459,7 +459,17 @@
       "first_seen": "2026-12-30T20:45:01+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T13:32:13+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T14:25:00"
+            ]
+          }
+        }
+      ]
     },
     "AXV7714": {
       "flight_number": "AXV7714",
