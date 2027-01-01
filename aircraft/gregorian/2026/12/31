@@ -33,6 +33,17 @@
         "board THR"
       ]
     },
+    "AXV7764": {
+      "flight_number": "AXV7764",
+      "registration": "EP-AXE",
+      "type": "B735",
+      "icao24": "730705",
+      "tracked_from": "2026-12-31T14:11:42+03:30",
+      "tracked_to": "2026-12-31T14:11:42+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "AXV7714": {
       "flight_number": "AXV7714",
       "registration": "EP-SAP",
@@ -77,6 +88,17 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "AXV7765": {
+      "flight_number": "AXV7765",
+      "registration": "EP-AXE",
+      "type": "B735",
+      "icao24": "730705",
+      "tracked_from": "2026-12-31T16:03:38+03:30",
+      "tracked_to": "2026-12-31T16:03:38+03:30",
+      "sources": [
+        "flightradar24"
       ]
     },
     "AXV7715": {
