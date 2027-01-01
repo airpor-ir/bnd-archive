@@ -1,0 +1,83 @@
+{
+  "arrivals": {
+    "IRC644": {
+      "flight_number": "IRC644",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI5560": {
+      "flight_number": "SHI5560",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1095": {
+      "flight_number": "IRM1095",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB912": {
+      "flight_number": "IRB912",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM1094": {
+      "flight_number": "IRM1094",
+      "registration": "EP-MJC",
+      "type": null,
+      "icao24": "733543",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB913": {
+      "flight_number": "IRB913",
+      "registration": "EP-MDQ",
+      "type": null,
+      "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI5561": {
+      "flight_number": "SHI5561",
+      "registration": "EP-FSA",
+      "type": null,
+      "icao24": "731a61",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
