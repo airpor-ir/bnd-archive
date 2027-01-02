@@ -33,6 +33,17 @@
         "board THR"
       ]
     },
+    "KRU2672": {
+      "flight_number": "KRU2672",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T10:40:32+03:30",
+      "tracked_to": "2027-01-01T11:48:26+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "IRB912": {
       "flight_number": "IRB912",
       "registration": "EP-MDQ",
@@ -43,9 +54,42 @@
       "sources": [
         "board THR"
       ]
+    },
+    "IRC647": {
+      "flight_number": "IRC647",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2027-01-01T14:26:17+03:30",
+      "tracked_to": "2027-01-01T16:23:23+03:30",
+      "sources": [
+        "flightradar24"
+      ]
     }
   },
   "departures": {
+    "KRU2673": {
+      "flight_number": "KRU2673",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T08:20:17+03:30",
+      "tracked_to": "2027-01-01T08:20:17+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC646": {
+      "flight_number": "IRC646",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2027-01-01T10:49:29+03:30",
+      "tracked_to": "2027-01-01T10:49:29+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "IRM1094": {
       "flight_number": "IRM1094",
       "registration": "EP-MJC",
@@ -57,11 +101,33 @@
         "board THR"
       ]
     },
+    "KRU2636": {
+      "flight_number": "KRU2636",
+      "registration": "EP-OPI",
+      "type": "F100",
+      "icao24": "733e09",
+      "tracked_from": "2027-01-01T13:38:39+03:30",
+      "tracked_to": "2027-01-01T15:05:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "IRB913": {
       "flight_number": "IRB913",
       "registration": "EP-MDQ",
       "type": null,
       "icao24": "733491",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC645": {
+      "flight_number": "IRC645",
+      "registration": "EP-APQ",
+      "type": null,
+      "icao24": "730611",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
